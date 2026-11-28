@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "awe-provenance: Audrey-Walter-Evans Provenance Gates"
+version: "0.1.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/Audrey-Walter-Evans/awe-provenance"
+url: "https://github.com/Audrey-Walter-Evans/awe-provenance"
+# TODO: set doi after Zenodo mints a software DOI from the v0.1.0 GitHub release
+# (enable the Zenodo GitHub app on this org repo first). Do not invent a DOI.
+# TODO: add contact / authors email audreywalterevans@gmail.com once Secret
+# confirms that Gmail account exists. Do not use this address until then.
+authors:
+  - family-names: "Walter-Evans"
+    given-names: "Audrey"
+    orcid: "https://orcid.org/0009-0004-9108-3995"
+    affiliation: "Freedom Angel Corp"
+abstract: "A small command line tool for the six provenance gates: look first, hash, map, check, cite, and log gaps. Standard library only. Holds no private methods, code, or data."
+keywords:
+  - provenance
+  - sha256
+  - reproducibility
+  - checklist
+references:
+  - type: data
+    title: "Audrey-Walter-Evans Linear A and Linear B Corpus Holdings Counts"
+    authors:
+      - family-names: "Walter-Evans"
+        given-names: "Audrey"
+        orcid: "https://orcid.org/0009-0004-9108-3995"
+    year: 2026
+    version: "0.1.0"
+    doi: "10.5281/zenodo.24635365"
+  - type: generic
+    title: "Audrey-Walter-Evans Provenance Gate Checklist"
+    authors:
+      - family-names: "Walter-Evans"
+        given-names: "Audrey"
+        orcid: "https://orcid.org/0009-0004-9108-3995"
+    year: 2026
+    version: "0.1.0"
+    doi: "10.5281/zenodo.24635367"
+  - type: article
+    title: "The GORILA Problem: Finding the Zombie in the Linear A Pipeline"
+    authors:
+      - family-names: "Walter-Evans"
+        given-names: "Audrey"
+        orcid: "https://orcid.org/0009-0004-9108-3995"
+    year: 2026
+    doi: "10.5281/zenodo.24635350"
+  - type: software
+    title: "Audrey-Walter-Evans Exact Fraction Ledger Check"
+    authors:
+      - family-names: "Walter-Evans"
+        given-names: "Audrey"
+        orcid: "https://orcid.org/0009-0004-9108-3995"
+    year: 2026
+    version: "0.1.0"
+    url: "https://oaudrey.com/tools/exact-fraction-ledger-check/"
