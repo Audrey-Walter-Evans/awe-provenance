@@ -72,3 +72,15 @@ Related work by the same author:
 ## Disclaimer
 
 Working software. It has not been peer reviewed and may change.
+
+## Use as a GitHub Action
+
+```yaml
+- uses: actions/checkout@v4
+- uses: Audrey-Walter-Evans/awe-provenance@v0.1.0
+  with:
+    command: verify
+    args: manifest.sha256.json
+```
+
+The step fails if any hash does not match. It reads files and never deletes or overwrites them.
