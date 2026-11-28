@@ -7,8 +7,14 @@ date-released: "2026-11-28"
 license: MIT
 repository-code: "https://github.com/Audrey-Walter-Evans/awe-provenance"
 url: "https://github.com/Audrey-Walter-Evans/awe-provenance"
-# TODO: set doi after Zenodo mints a software DOI from the v0.1.0 GitHub release
-# (enable the Zenodo GitHub app on this org repo first). Do not invent a DOI.
+doi: "10.5281/zenodo.24635595"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24635595"
+    description: "The version 0.1.0 DOI"
+  - type: doi
+    value: "10.5281/zenodo.24635594"
+    description: "The concept DOI (all versions)"
 # TODO: add contact / authors email audreywalterevans@gmail.com once Secret
 # confirms that Gmail account exists. Do not use this address until then.
 authors:

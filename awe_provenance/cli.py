@@ -25,7 +25,8 @@ from . import __version__
 CITE_TEXT = """Cite as Audrey Walter-Evans.
 
 Walter-Evans, A. (2026). awe-provenance (Version {v}) [Computer software].
-https://github.com/Audrey-Walter-Evans/awe-provenance
+Zenodo. https://doi.org/10.5281/zenodo.24635595
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.24635594
 ORCID: https://orcid.org/0009-0004-9108-3995
 
 @software{{walterevans2026aweprov,
@@ -33,8 +34,9 @@ ORCID: https://orcid.org/0009-0004-9108-3995
   title   = {{awe-provenance}},
   year    = {{2026}},
   version = {{{v}}},
+  doi     = {{10.5281/zenodo.24635595}},
   url     = {{https://github.com/Audrey-Walter-Evans/awe-provenance}},
-  note    = {{ORCID 0009-0004-9108-3995}}
+  note    = {{ORCID 0009-0004-9108-3995. Concept DOI: 10.5281/zenodo.24635594}}
 }}
 """
 

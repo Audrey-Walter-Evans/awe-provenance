@@ -4,6 +4,7 @@
 
 By **Audrey Walter-Evans**, Freedom Angel Corp, ORCID [0009-0004-9108-3995](https://orcid.org/0009-0004-9108-3995).
 Version 0.1.0. Licence: MIT. Python 3.9 or newer. No other packages needed.
+[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.24635595.svg)](https://doi.org/10.5281/zenodo.24635595)
 
 | Gate | Command | What it does |
 |---|---|---|
@@ -51,9 +52,9 @@ This tool holds no research data, no sign lists, no readings, and no private met
 
 **Cite as Audrey Walter-Evans.**
 
-> Walter-Evans, A. (2026). *awe-provenance* (Version 0.1.0) [Computer software]. https://github.com/Audrey-Walter-Evans/awe-provenance
+> Walter-Evans, A. (2026). *awe-provenance* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24635595
 
-GitHub shows a "Cite this repository" button from `CITATION.cff`. `awe-prov cite` prints the same text.
+The concept DOI for all versions is https://doi.org/10.5281/zenodo.24635594. GitHub shows a "Cite this repository" button from `CITATION.cff`. `awe-prov cite` prints the same text.
 
 Related work by the same author:
 
@@ -66,7 +67,6 @@ Related work by the same author:
 
 ## Pending
 
-- A software DOI will be added after the first Zenodo-linked GitHub release. Do not invent one.
 - The public contact email will be set to audreywalterevans@gmail.com once that account is confirmed. Do not use this address until then.
 
 ## Disclaimer
