@@ -1,0 +1,30 @@
+name: AWE Provenance Gates
+description: Free provenance checks for datasets and sources. Hash manifests, page maps and gap logs. Never deletes or overwrites.
+author: Audrey Walter-Evans
+branding:
+  icon: check-circle
+  color: green
+inputs:
+  command:
+    description: 'awe-prov command to run: verify, manifest, look, pagemap, gaps or cite.'
+    required: true
+  args:
+    description: 'Arguments for the command, separated by spaces (for example a manifest path).'
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Install awe-provenance
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+      run: python3 -m pip install --quiet "$ACTION_PATH"
+    - name: Run awe-prov
+      shell: bash
+      env:
+        AWE_COMMAND: ${{ inputs.command }}
+        AWE_ARGS: ${{ inputs.args }}
+      run: |
+        read -r -a extra <<< "$AWE_ARGS"
+        awe-prov "$AWE_COMMAND" "${extra[@]}"
